@@ -2,9 +2,13 @@
 
 My practice work for the Python with AI course.
 
-- `unsolved/` - practice questions for each lecture (lecture 07 to 44), the question is at the top of each file
-- `solved/` - worked examples from class
-- `practice mini project/` - small project (animal shelter)
-- `student result project 1/` - student result management program (run `main.py`)
+## Python Lectures
+One folder per lecture (Lecture 01 to Lecture 44). Each one has:
+- `PDF/` - the lecture slides
+- `Solved/` - worked examples from class
+- `Unsolved/` - the practice questions I answered (question at the top of each file)
 
-Some lectures don't have a folder (1-6 and 21) because they didn't have coding practice.
+Lecture 32 also has a `Mini Project/` (animal shelter).
+
+## Python Projects
+- `Project 1 - Student Grading System/` - student result management program (run `main.py`)
